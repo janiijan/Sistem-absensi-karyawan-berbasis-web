@@ -49,3 +49,8 @@ docker compose down
 - `docker/` — Dockerfile PHP, Nginx, entrypoint
 - `ui/` — prototipe UI statis (referensi)
 - `docker-compose.yml` — orkestrasi layanan
+
+
+
+
+Link Recording Hasil Aplikasi: https://drive.google.com/file/d/1yUJUbRiaVvsH8hryjjozMJ-7QuQy_N-u/view?usp=sharing
